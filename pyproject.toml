@@ -1,0 +1,4 @@
+[project]
+name = "niwut"
+version = "0.1.0"
+description = "First weekday checks for locale identifiers (python, single file, no dependencies)"
